@@ -209,7 +209,6 @@ git reset
 ## Use Cases
 
 - Learn DevOps from scratch
-- Prep for DevSecOps interviews
 - Build real-world delivery pipelines
 - Teach DevOps to students or teams
 
